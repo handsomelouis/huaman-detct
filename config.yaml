@@ -1,0 +1,10 @@
+
+plugin_name: "human dectect"
+version: "2.6.0"
+
+
+warning_message:
+  title: "human detect"
+  text: "是否安装human dectct？"
+
+download_dir: "./downloads"
